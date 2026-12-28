@@ -846,6 +846,13 @@ fbq('track','ViewContent',{content_name:'Medicine Music Songbook',content_type:'
     .hg-thumb { width: 50px; height: 50px; }
   }
 </style>
+<style>
+  /* sold out (Dec 2026) */
+  .pricing-card.soldout { opacity: .6; }
+  .pricing-card.soldout img { filter: grayscale(.7); }
+  .pricing-card.soldout .discount-badge { background: #6b6259; color: #efe7d8; }
+  .btn-soldout { pointer-events: none; cursor: default; opacity: .75; text-align: center; }
+</style>
 </head>
 <body>
 
@@ -936,14 +943,13 @@ fbq('track','ViewContent',{content_name:'Medicine Music Songbook',content_type:'
         <a href="https://veenamusic.com/cart/67989269971112:1" class="btn-outline" data-buy="Medicine Music Songbook" data-value="74">Order Now</a>
       </div>
 
-      <div class="pricing-card best">
-        <span class="best-badge">Best value</span>
+      <div class="pricing-card soldout">
         <div class="card-media"><img src="/img/bundle-card.jpg" alt="The Mantra and Medicine Music Songbooks together" loading="lazy"></div>
-        <div class="discount-badge">SAVE $30</div>
+        <div class="discount-badge">SOLD OUT</div>
         <p class="pricing-name">Mantra + Medicine Bundle</p>
-        <p class="pricing-price">$123 <span class="pricing-original">$153</span></p>
-        <p class="pricing-desc">Add the Mantra Songbook. Both books, both PDFs, my first songbook free and free shipping. In stock, ships from the US in 3 to 7 days.</p>
-        <a href="https://veenamusic.com/cart/67989272068264:1" class="btn-gold" data-buy="Mantra + Medicine Songbook Bundle" data-value="123">Get the Bundle</a>
+        <p class="pricing-price">Sold out</p>
+        <p class="pricing-desc">The bundle has sold out with the printed Mantra Songbook. The Medicine Music Songbook is still in stock on its own.</p>
+        <span class="btn-outline btn-soldout" aria-disabled="true">Sold out</span>
       </div>
 
     </div>
